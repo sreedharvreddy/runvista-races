@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "checked": "2026-12-06",
+  "races": [
+    {
+      "name": "Vasai-Virar Mayor's Marathon",
+      "city": "Vasai-Virar",
+      "date": "2026-12-13",
+      "distances": [
+        "full",
+        "half",
+        "10k"
+      ],
+      "source": "Race website",
+      "url": "https://vvmm.in/iis6954.asp"
+    },
+    {
+      "name": "Freshworks Chennai Marathon",
+      "city": "Chennai",
+      "date": "2027-01-03",
+      "distances": [
+        "full",
+        "half",
+        "10k"
+      ],
+      "source": "Race website",
+      "url": "https://www.thechennaimarathon.com/"
+    },
+    {
+      "name": "Tata Mumbai Marathon",
+      "city": "Mumbai",
+      "date": "2027-01-17",
+      "distances": [
+        "full",
+        "half",
+        "10k"
+      ],
+      "source": "Race website",
+      "url": "https://tatamumbaimarathon.procam.in/"
+    },
+    {
+      "name": "Auroville Marathon",
+      "city": "Auroville",
+      "date": "2027-02-14",
+      "distances": [
+        "full",
+        "half",
+        "10k"
+      ],
+      "source": "Ahotu"
+    },
+    {
+      "name": "Cognizant New Delhi Marathon",
+      "city": "New Delhi",
+      "date": "2027-02-28",
+      "distances": [
+        "full",
+        "half",
+        "10k"
+      ],
+      "source": "Race website",
+      "url": "https://www.newdelhimarathon.com/"
+    },
+    {
+      "name": "TCS World 10K Bengaluru",
+      "city": "Bengaluru",
+      "date": "2027-04-25",
+      "distances": [
+        "10k"
+      ],
+      "source": "AIMS",
+      "url": "https://aims-worldrunning.org/races/744.html"
+    },
+    {
+      "name": "Ladakh Marathon",
+      "city": "Leh",
+      "date": "2027-09-12",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "source": "Race website",
+      "url": "https://ladakhmarathon.com/"
+    },
+    {
+      "name": "Vedanta Delhi Half Marathon",
+      "city": "New Delhi",
+      "date": "2027-10-17",
+      "distances": [
+        "half"
+      ],
+      "source": "Race website",
+      "url": "https://vedantadelhihalfmarathon.procam.in/"
+    }
+  ]
+}
