@@ -137,6 +137,17 @@
       "source": "AIMS"
     },
     {
+      "name": "Hyderabad Runners Club Run",
+      "city": "Hyderabad",
+      "date": "2027-02-21",
+      "distances": [
+        "half",
+        "10k"
+      ],
+      "source": "fstr",
+      "url": "https://fstr.in/event/hyderabad-runners-club-run-2027-hyderabad-2027"
+    },
+    {
       "name": "IEM-UEM Kolkata Marathon",
       "city": "Kolkata",
       "date": "2027-02-21",
@@ -179,18 +190,6 @@
       ],
       "source": "AIMS",
       "url": "https://aims-worldrunning.org/races/744.html"
-    },
-    {
-      "name": "NMDC Hyderabad Marathon",
-      "city": "Hyderabad",
-      "date": "2027-08-28",
-      "distances": [
-        "full",
-        "half",
-        "10k"
-      ],
-      "source": "AIMS",
-      "url": "https://nmdchyderabadmarathon.com/"
     },
     {
       "name": "Ladakh Marathon",
