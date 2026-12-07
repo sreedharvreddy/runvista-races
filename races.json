@@ -1,7 +1,29 @@
 {
   "version": 1,
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "races": [
+    {
+      "name": "Kamineni East Hyderabad Half Marathon",
+      "city": "Hyderabad",
+      "date": "2026-12-13",
+      "distances": [
+        "half",
+        "10k"
+      ],
+      "source": "Race website",
+      "url": "https://lbnagarrunners.com/events/detail/kamineni-east-hyderabad-half-marathon-2026/"
+    },
+    {
+      "name": "SKF Goa River Marathon",
+      "city": "Goa",
+      "date": "2026-12-13",
+      "distances": [
+        "full",
+        "half",
+        "10k"
+      ],
+      "source": "AIMS"
+    },
     {
       "name": "Vasai-Virar Mayor's Marathon",
       "city": "Vasai-Virar",
@@ -13,6 +35,28 @@
       ],
       "source": "Race website",
       "url": "https://vvmm.in/iis6954.asp"
+    },
+    {
+      "name": "SBI Green Marathon Hyderabad",
+      "city": "Hyderabad",
+      "date": "2026-12-20",
+      "distances": [
+        "half",
+        "10k"
+      ],
+      "source": "Race website",
+      "url": "https://greenmarathon.in/cities/hyderabad.html"
+    },
+    {
+      "name": "Telangana Ultra Marathon",
+      "city": "Hyderabad",
+      "date": "2026-12-20",
+      "distances": [
+        "full",
+        "half",
+        "10k"
+      ],
+      "source": "Asia Run Calendar"
     },
     {
       "name": "Freshworks Chennai Marathon",
@@ -39,6 +83,38 @@
       "url": "https://tatamumbaimarathon.procam.in/"
     },
     {
+      "name": "Telangana Half Marathon",
+      "city": "Hyderabad",
+      "date": "2027-01-24",
+      "distances": [
+        "half",
+        "10k"
+      ],
+      "source": "District",
+      "url": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets"
+    },
+    {
+      "name": "Hare Krishna Run",
+      "city": "Hyderabad",
+      "date": "2027-02-07",
+      "distances": [
+        "10k"
+      ],
+      "source": "District",
+      "url": "https://www.district.in/events/hare-krishna-run-2027-2nd-edition-feb6-2027-buy-tickets"
+    },
+    {
+      "name": "AU Jaipur Marathon",
+      "city": "Jaipur",
+      "date": "2027-02-14",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "source": "District",
+      "url": "https://www.district.in/events/au-jaipur-marathon-2027-buy-tickets"
+    },
+    {
       "name": "Auroville Marathon",
       "city": "Auroville",
       "date": "2027-02-14",
@@ -48,6 +124,39 @@
         "10k"
       ],
       "source": "Ahotu"
+    },
+    {
+      "name": "Bodhgaya Marathon - Run For Global Peace",
+      "city": "Bodh Gaya",
+      "date": "2027-02-14",
+      "distances": [
+        "full",
+        "half",
+        "10k"
+      ],
+      "source": "AIMS"
+    },
+    {
+      "name": "Hyderabad Runners Club Run",
+      "city": "Hyderabad",
+      "date": "2027-02-21",
+      "distances": [
+        "half",
+        "10k"
+      ],
+      "source": "fstr",
+      "url": "https://fstr.in/event/hyderabad-runners-club-run-2027-hyderabad-2027"
+    },
+    {
+      "name": "IEM-UEM Kolkata Marathon",
+      "city": "Kolkata",
+      "date": "2027-02-21",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "source": "District",
+      "url": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets"
     },
     {
       "name": "Cognizant New Delhi Marathon",
@@ -60,6 +169,17 @@
       ],
       "source": "Race website",
       "url": "https://www.newdelhimarathon.com/"
+    },
+    {
+      "name": "Mana Hyderabad Half Marathon",
+      "city": "Hyderabad",
+      "date": "2027-03-07",
+      "distances": [
+        "half",
+        "10k"
+      ],
+      "source": "District",
+      "url": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets"
     },
     {
       "name": "TCS World 10K Bengaluru",
