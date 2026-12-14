@@ -1,41 +1,7 @@
 {
   "version": 1,
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "races": [
-    {
-      "name": "Kamineni East Hyderabad Half Marathon",
-      "city": "Hyderabad",
-      "date": "2026-12-13",
-      "distances": [
-        "half",
-        "10k"
-      ],
-      "source": "Race website",
-      "url": "https://lbnagarrunners.com/events/detail/kamineni-east-hyderabad-half-marathon-2026/"
-    },
-    {
-      "name": "SKF Goa River Marathon",
-      "city": "Goa",
-      "date": "2026-12-13",
-      "distances": [
-        "full",
-        "half",
-        "10k"
-      ],
-      "source": "AIMS"
-    },
-    {
-      "name": "Vasai-Virar Mayor's Marathon",
-      "city": "Vasai-Virar",
-      "date": "2026-12-13",
-      "distances": [
-        "full",
-        "half",
-        "10k"
-      ],
-      "source": "Race website",
-      "url": "https://vvmm.in/iis6954.asp"
-    },
     {
       "name": "SBI Green Marathon Hyderabad",
       "city": "Hyderabad",
