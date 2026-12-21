@@ -1,63 +1,7 @@
 {
   "version": 1,
-  "checked": "2026-12-07",
+  "checked": "2026-12-21",
   "races": [
-    {
-      "name": "Kamineni East Hyderabad Half Marathon",
-      "city": "Hyderabad",
-      "date": "2026-12-13",
-      "distances": [
-        "half",
-        "10k"
-      ],
-      "source": "Race website",
-      "url": "https://lbnagarrunners.com/events/detail/kamineni-east-hyderabad-half-marathon-2026/"
-    },
-    {
-      "name": "SKF Goa River Marathon",
-      "city": "Goa",
-      "date": "2026-12-13",
-      "distances": [
-        "full",
-        "half",
-        "10k"
-      ],
-      "source": "AIMS"
-    },
-    {
-      "name": "Vasai-Virar Mayor's Marathon",
-      "city": "Vasai-Virar",
-      "date": "2026-12-13",
-      "distances": [
-        "full",
-        "half",
-        "10k"
-      ],
-      "source": "Race website",
-      "url": "https://vvmm.in/iis6954.asp"
-    },
-    {
-      "name": "SBI Green Marathon Hyderabad",
-      "city": "Hyderabad",
-      "date": "2026-12-20",
-      "distances": [
-        "half",
-        "10k"
-      ],
-      "source": "Race website",
-      "url": "https://greenmarathon.in/cities/hyderabad.html"
-    },
-    {
-      "name": "Telangana Ultra Marathon",
-      "city": "Hyderabad",
-      "date": "2026-12-20",
-      "distances": [
-        "full",
-        "half",
-        "10k"
-      ],
-      "source": "Asia Run Calendar"
-    },
     {
       "name": "Freshworks Chennai Marathon",
       "city": "Chennai",
@@ -190,6 +134,18 @@
       ],
       "source": "AIMS",
       "url": "https://aims-worldrunning.org/races/744.html"
+    },
+    {
+      "name": "NMDC Hyderabad Marathon",
+      "city": "Hyderabad",
+      "date": "2027-08-28",
+      "distances": [
+        "full",
+        "half",
+        "10k"
+      ],
+      "source": "AIMS",
+      "url": "https://nmdchyderabadmarathon.com/"
     },
     {
       "name": "Ladakh Marathon",
